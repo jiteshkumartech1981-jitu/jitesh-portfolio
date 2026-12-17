@@ -19,14 +19,9 @@ export function Footer({
       }}
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-        <div>
-          <p className="font-mono text-sm font-semibold" style={{ color: "var(--text-primary)" }}>
-            {profile.fullName}
-          </p>
-          <p className="mt-1 text-xs" style={{ color: "var(--text-secondary)" }}>
-            {profile.headline} · Built with Next.js, TypeScript, Tailwind CSS, Spring Boot & MySQL
-          </p>
-        </div>
+        <p className="text-xs" style={{ color: "var(--text-muted)" }}>
+          © {new Date().getFullYear()} All rights reserved.
+        </p>
 
         <div className="flex flex-wrap items-center gap-4 text-xs font-medium" style={{ color: "var(--text-secondary)" }}>
           <Link href="/projects" className="transition-colors hover:text-[var(--accent)]">
