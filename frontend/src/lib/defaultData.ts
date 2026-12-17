@@ -30,9 +30,9 @@ export const VERIFIED_FALLBACK_PORTFOLIO: PortfolioOverview = {
       "Break down ambiguous requirements into clear data models and API contracts, validate edge cases early, write readable and maintainable modules, and test end-to-end user flows.",
     currentlyWorkingOn:
       "Expanding my personal developer portfolio platform and refining full-stack projects with clean documentation and deployment pipelines.",
-    email: null,
-    phone: null,
-    location: null,
+    email: "jiteshkumar.tech1981@gmail.com",
+    phone: "+917079232001",
+    location: "Sonipat, Haryana, India",
     profileImageUrl: null,
     resumeUrl: null,
     availableForFreelance: true,
